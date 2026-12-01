@@ -1,0 +1,11 @@
+# Doctor Search Feature
+
+## Description
+This feature allows patients to search for doctors.
+
+## Requirements
+
+1. Search doctors by name.
+2. Search doctors by specialization.
+3. View doctor details.
+4. Check doctor availability.
