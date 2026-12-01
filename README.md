@@ -14,6 +14,6 @@ This project is designed to manage hospital appointments online.
 
 ## Team Members
 
-- Member 1: Your Name
-- Member 2: Team Member Name
-- Member 3: Team Member Name
+- Member 1
+- Member 2
+- Member 3
